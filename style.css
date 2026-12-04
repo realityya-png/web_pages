@@ -125,7 +125,7 @@ overflow-wrap: break-word;
 h1{text-align: center; margin-bottom: 20px;}
 
 /* Планшеты и телефоны */
-@media (max-width: 768px) {
+@media (max-width: 800px) {
   header .container {
     flex-direction: column;   /* лого сверху, меню снизу */
     height: auto;             /* убираем фиксированную высоту */
@@ -160,7 +160,7 @@ h1{text-align: center; margin-bottom: 20px;}
 }
 
 
-@media (max-width: 480px) {
+@media (max-width: 500px) {
   .logo {
     font-size: 20px;
     padding: 8px 12px;
