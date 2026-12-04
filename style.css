@@ -124,6 +124,69 @@ overflow-wrap: break-word;
 }
 h1{text-align: center; margin-bottom: 20px;}
 
+/* Планшеты и телефоны */
+@media (max-width: 768px) {
+  header .container {
+    flex-direction: column;   /* лого сверху, меню снизу */
+    height: auto;             /* убираем фиксированную высоту */
+    align-items: center;
+    gap: 15px;
+    padding: 15px 10px;
+  }
+
+  .logo {
+    position: static;         /* отключаем relative */
+    left: 0;                  /* убираем сдвиг вправо */
+    top: 0;
+    font-size: 24px;          /* было 43px */
+    padding: 10px 15px;
+    border-width: 4px;        /* аккуратнее пунктир */
+  }
+
+  nav {
+    width: 100%;
+    justify-content: center;
+  }
+
+  ul {
+    flex-wrap: wrap;          /* пункты меню переносятся */
+    justify-content: center;
+    gap: 10px;
+  }
+
+  li {
+    padding: 10px 12px;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .logo {
+    font-size: 20px;
+    padding: 8px 12px;
+  }
+
+  ul {
+    gap: 8px;
+  }
+
+  li {
+    padding: 8px 10px;
+    font-size: 14px;
+  }
+
+
+  .cards {
+    width: 100%;
+    min-height: auto;
+  }
+
+  .cards a {
+    margin-top: 20px;
+    margin-left: 0;
+    text-align: center;
+  }
+}
 img{
 border-radius: 12px;
 margin-top: 15px;
